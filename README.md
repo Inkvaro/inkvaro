@@ -1,8 +1,8 @@
 # Inkvaro
 
-Inkvaro is a private notebook app for Windows. Write notes and documents, keep pictures and draw on whiteboards. Everything is encrypted on your own computer before it is saved.
+Inkvaro is a private notebook app for Windows and Android. Write notes and documents, keep pictures and draw on whiteboards. Everything is encrypted on your own device before it is saved, and your phone and PC can sync over your own Wi-Fi.
 
-**[Download for Windows](https://github.com/inkvaro/inkvaro/releases/latest)** | [Website](https://inkvaro.github.io/) | [Discord](https://discord.gg/XcNNt3aA5u)
+**[Download for Windows or Android](https://github.com/inkvaro/inkvaro/releases/latest)** | [Website](https://inkvaro.github.io/) | [Discord](https://discord.gg/XcNNt3aA5u)
 
 ![Inkvaro's home screen](https://inkvaro.github.io/home.png)
 
